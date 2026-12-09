@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Documentation Helper</title>
+  <link rel = "icon" type = "image/png" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+        <header class="app-header">
+
+        <h1>Documentation Helper</h1>
+
+        <button
+            type="button"
+            id="themeToggle"
+            aria-pressed="false">
+            🌙 Dark Mode
+        </button>
+
+    </header>
+    <form id="documentationForm">
+      <label for="technician">Technician Name:</label>
+      <input id="technician" type="text" placeholder="Enter Technician's Name" required>
+      <label for="customerName">Customer Name:</label>
+      <input id="customerName" type="text" placeholder="Enter Customer's Name" required>
+      <label for="ticket">Request ID:</label>
+      <input id="ticket" type="text" placeholder="Enter Request ID" required>
+      <label for="topic">Topic:</label>
+      <input id="topic" type="text" placeholder="Enter Customer's Topic" required>
+      <label for="attempt">Attempt to Contact:</label>
+      <select id="attempt">
+        <option value="1">1st Attempt</option>
+        <option value="2">2nd Attempt</option>
+        <option value="3">3rd Attempt</option>
+      </select>
+      <div class="actions">
+        <button type="button" id="generateEmail">Generate Email</button>
+        <button type="button" id="generateMessage">Generate Message</button>
+        <button type="button" id="generateOOO">Generate Out Out of Office Email</button>
+      </div>
+    </form>
+    <hr>
+    <h2>Generated Template</h2>
+    <textarea id="generatedTemplate" placeholder="Your generated template will appear here..." aria-label="Generated template"></textarea>
+    <button type="button" id="copyTemplate">Copy to Clipboard</button>
+    <p id="status" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>
